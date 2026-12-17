@@ -1,20 +1,25 @@
-# Prompt Translator
+# Agent Skills
 
-An agent skill ([`SKILL.md`](./SKILL.md)) that translates raw, spoken, colloquial, or vibe-based descriptions into **precise, canonical domain terminology** and high-signal AI prompts — while teaching you the exact vocabulary behind your ideas.
+A collection of agent skills (`SKILL.md` files).
+
+## Skills
+
+| Skill | Path | Description |
+| :--- | :--- | :--- |
+| **Prompt Translator** | [`skills/prompt-translator/SKILL.md`](./skills/prompt-translator/SKILL.md) | Translates raw, spoken, colloquial, or vibe-based descriptions into precise, canonical domain terminology and high-signal AI prompts while teaching you the exact vocabulary. |
+| **Socratic Tutor** | [`skills/socratic-tutor/SKILL.md`](./skills/socratic-tutor/SKILL.md) | Structured Socratic (maieutic) tutoring to take you from your current level to mastery on any topic: diagnostic placement, 0–5 skill map, strict evaluation, spaced review, and final assessment. |
 
 ## Install
 
 Using the [skills CLI](https://skills.sh):
 
 ```bash
+# Install all skills
 npx skills add chiefautism/prompt-translator
+
+# Or install a specific skill
+npx skills add chiefautism/prompt-translator --skill prompt-translator
+npx skills add chiefautism/prompt-translator --skill socratic-tutor
 ```
 
-Or copy [`SKILL.md`](./SKILL.md) directly into your agent's skills directory (e.g. `~/.agents/skills/prompt-translator/SKILL.md` or `.claude/skills/prompt-translator/SKILL.md`).
-
-## Modes
-
-- **Translate** *(default)* — Paste a raw idea, voice transcript, or messy prompt to get a crisp **Translated Prompt**, a compact **Terminology Map**, and optional **Quick Swaps**.
-- **Name That Thing** — Ask *"what's it called when..."* to get the canonical term, close cousins, and a ready-to-use prompt snippet.
-- **Live Translator** — Say *"translator mode"* to stay in ultra-lean translation mode until you say *"stop"* or *"run it"*.
-- **Translate & Execute** — Say *"translate and build/do this"* to lock in the terminology first, then execute immediately.
+Or copy either `SKILL.md` directly into your agent's skills directory (e.g. `~/.agents/skills/<skill-name>/SKILL.md` or `.claude/skills/<skill-name>/SKILL.md`).
